@@ -34,7 +34,7 @@ user_input = st.text_input("Enter your message:")
 # Button
 if st.button("Generate Reply"):
     if user_input.strip():
-        response = gen_reply(user_input, db)
-        st.write(response)
+        #response = gen_reply(user_input, db)
+        st.write('response')
     else:
         st.warning("Please enter some text first!")
