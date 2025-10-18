@@ -1,0 +1,711 @@
+HB — 8/24/2025 6:06 PM
+السلام عليكم
+بكره في محاضره ولا بتكون مسجله؟
+abdulelah.9876 — 8/24/2025 8:22 PM
+وعليكم السلام 
+اعتقد بتكون نفس اليوم
+WCD-Idris — 8/24/2025 11:03 PM
+📢 Week 0 – Session Details (Mon–Thu)
+
+We hope you are settling in well with the bootcamp. Please find below the updated details for the remaining Week 0 sessions:
+
+🔗 Zoom Link (Mon–Thu): https://us02web.zoom.us/j/84023338594
+
+⏰ Time: 9:00 AM – 12:00 PM (Riyadh Time)
+📅 Dates: Monday, Aug 25 – Thursday, Aug 28, 2025
+
+⚠️ Note: This is a different link from Day 1.
+📅 Calendar invites have already been sent — this post is just to make sure everyone has the correct link.
+
+Attendance is mandatory. Please be on time, as attendance will be taken daily. ✅
+Zoom
+Join our Cloud HD Video Meeting
+Zoom is the leader in modern enterprise cloud communications.
+Join our Cloud HD Video Meeting
+WCD-Idris — 8/25/2025 9:02 AM
+Dear Students, 
+
+Yesterday's orientation video and slides have been posted on the learning portal.
+WCD-Idris — 8/25/2025 11:36 AM
+Dear students,
+During week 0, we'd like you to complete 2 surveys. Most of you have completed the first one during the orientation session. Please make sure you complete both surveys so we know about your background and learning objectives. We're hoping to use this information to track your learning progress better throughout the bootcamp.
+Survey 1 (student background): https://forms.gle/VaCxqW8eqnmwWWEi7
+Survey 2 (AI skills, goals): https://forms.gle/9gDjXv6YEV5UnZbC9
+Google Docs
+GenAI MLOps/LLMOps Bootcamp Student Background Survey
+This survey helps us understand your background, motivations, and technical familiarity to tailor the boot camp experience.
+Image
+Google Docs
+GenAI LLMOps Bootcamp Skillset & Objective Survey
+This survey helps us understand your current AI skills and learning objectives so we can support you better.
+Image
+WCD-Idris — 8/26/2025 11:18 AM
+Dear students,
+Please note that for all weeks you need to be in class till end of class time. Kindly follow that following tomorrow. Thank you.
+WCD-Idris — 8/26/2025 6:19 PM
+📢 Dear students 
+
+If you have any questions or are facing any issues during the bootcamp, please use the document linked below to share your queries. Our team will be checking it regularly and get back to you.
+
+https://docs.google.com/spreadsheets/d/1bHfArLOoEHmyoLj-TfImW1JaNGQTH9BV0XGm4XU9u4Y/edit?usp=sharing
+
+We encourage you to add your inputs here so we can support you better! ✅
+Google Docs
+Week 0 Office Hour Tickets
+shaohua-weclouddata — 8/31/2025 10:34 AM
+Hi class, it will be great if we don't share any weclouddata content and material in the 2025-q3-onsite-bootcamps and public channel.
+shaohua-weclouddata — 8/31/2025 1:58 PM
+Here's the link to join the project discussion session: https://us02web.zoom.us/j/4722086140?pwd=WkNvZTNSL2puVXAyTEhucUY2MGFFZz09#success
+shaohua-weclouddata — 9/1/2025 5:19 AM
+Hi class, as discussed yesterday, we will start the capstone project research today. The goal is to submit the draft proposal and presentation at the end of week 2. You can find the instructions on the learning portal under Capstone Project. Yesterday's intro recording has been uploaded. 
+
+We will post new project ideas on a daily basis and you can either submit multiple proposals or focus on the one that you like. We will assign proposal groups in week 2. You will be given 1-2 hours a day to work on them and that's definitely enough time. 
+
+For students who choose to go through daily lectures, please follow the teaching schedule.
+For students who prefer to start doing more research about the projects, there will be a separate zoom link posted at the beginning of the day. It's self-guided, so there's no lessons. If you miss it or choose to go through lectures, you won't be missing anything.
+
+Project introduction and discussion will happen usually during the last 1-2 hours of the day during week 1 and 2.
+Image
+Image
+shaohua-weclouddata — 9/1/2025 9:35 AM
+Hi class, i've opened this zoom room for those of you who'd like to start the self-paced project research. Feel free to join when you feel necessary: https://us02web.zoom.us/j/4722086140?pwd=WkNvZTNSL2puVXAyTEhucUY2MGFFZz09
+Zoom
+Join our Cloud HD Video Meeting
+Zoom is the leader in modern enterprise cloud communications.
+Join our Cloud HD Video Meeting
+Esteban - Gen AI - WCD
+ started a thread: Python - Functions - Onsite. See all threads. — 9/1/2025 9:45 AM
+Python - Functions - Onsite
+3 Messages ›
+There are no recent messages in this thread.
+shaohua-weclouddata — 9/1/2025 10:38 AM
+https://web.stanford.edu/~cpiech/bio/papers/deepKnowledgeTracing.pdf
+shaohua-weclouddata — 9/1/2025 11:45 AM
+We will regroup at around 3:50pm (3:30pm for 20 minute prayer break) this afternoon to have a discussion about AI for education today.
+Esteban - Gen AI - WCD
+ started a thread: Python Day 2 - Onsite - Challenge. See all threads. — 9/1/2025 1:12 PM
+Python Day 2 - Onsite - Challenge
+3 Messages ›
+There are no recent messages in this thread.
+shaohua-weclouddata — 9/1/2025 3:52 PM
+https://us02web.zoom.us/j/4722086140?pwd=WkNvZTNSL2puVXAyTEhucUY2MGFFZz09 Hi class, the last hour of today will again be project discussion. If your class is avaiable feel free to join. If you're busy, no worries.
+Zoom
+Join our Cloud HD Video Meeting
+Zoom is the leader in modern enterprise cloud communications.
+Join our Cloud HD Video Meeting
+shaohua-weclouddata — 9/1/2025 4:51 PM
+https://miro.com/app/board/uXjVJON3pp8=/ Here's the miro board for group assignment.
+Miro
+GenAI Bootcamp - Edtech Idea Board
+Image
+Sara AlSadoun — 9/1/2025 9:48 PM
+https://chat.whatsapp.com/BUY8dfcn4Vc1F7pmuGzNgU?mode=ems_copy_h_c
+WhatsApp.com
+Generative AI (onsite)-SDA
+WhatsApp Group Invite
+
+shaohua-weclouddata — 9/2/2025 9:10 AM
+Morning class, the project research zoom room will be open in about 1 hour. We will share the link.
+shaohua-weclouddata — 9/2/2025 10:14 AM
+Hi class, I've recorded a video to explain "How to break down a problem with the RFP AI as an example" and uploaded it to the portal. Please check it out. We will spend the last hour of the day to continue the group research.
+Image
+Abdullah Alaql — 9/2/2025 11:43 AM
+nest_list=['a','b','c',['1','2','3',['/','?',['q','e',[100,200,300]]]]]
+new_list=[]
+for each_item in nest_list:
+
+  if type(each_item)==list:
+    for each_item2 in each_item:
+      new_list.append(each_item2)
+  else:
+    new_list.append(each_item)
+
+  for each_item3 in new_list:
+    if type(each_item3)==list:
+      for each_item4 in each_item3:
+        new_list.append(each_item4)
+    if type(each_item3)==list:
+      new_list.remove(each_item3)
+print(new_list)
+Sara AlSadoun — 9/2/2025 11:43 AM
+Image
+nested_list=['a','e','i','o','u',[2,3,4]]
+new_list = []
+solution; ['a', 'e', 'i', 'o', 'u', 2, 3, 4]
+for each_element in nested_list:
+  new_list.extend(each_element)
+print(new_list)
+nested_list=['a','e','i','o','u',[2,3,4]]
+new_list = []
+solution; ['a', 'e', 'i', 'o', 'u', 2, 3, 4]
+for each_element in nested_list:
+  if type(each_element) == list:
+    new_list.extend(each_element)
+  else:
+    new_list.append(each_element)
+print(new_list)
+ABDULAZIZ ALSOHIMY — 9/2/2025 11:43 AM
+def flatten(seq):
+    result = []
+    for item in seq:
+        if isinstance(item, list):
+            result.extend(flatten(item))  # recursive call
+        else:
+            result.append(item)
+    return result
+
+nested_list = ['a', 'e', 'i', 'o', 'u', [2, 3, 4, [34,34,34]]]
+single_list = flatten(nested_list)
+
+print(single_list)   # ['a', 'e', 'i', 'o', 'u', 2, 3, 4]
+NORA — 9/2/2025 11:46 AM
+def make_flat(list_input):
+    flat_items = []
+    for element in list_input:
+        if isinstance(element, list):
+            flat_items.extend(make_flat(element))
+        else:
+            flat_items.append(element)
+    return flat_items
+
+my_nested = ['a', 'e', 'i', 'o', 'u', [2, 3, 4, [34, 34, 34]]]
+flat_result = make_flat(my_nested)
+
+print(flat_result)
+WCD-Carlo — 9/2/2025 3:16 PM
+https://colab.research.google.com/drive/1604N3EMXDLmyM4g3OCh_NPNHpKYE5r49#scrollTo=CnNPI2X26eMw
+Google Colab
+Image
+shaohua-weclouddata — 9/2/2025 3:52 PM
+Project Proposal Exercise
+
+Hi class, I got a request to clarify the requirements for the project proposal. Here they are: 
+
+It's a group exercise and each group will do a presentation of their proposal next Thursday.
+Proposal template should be part of your research
+Each member needs to submit the proposal and select their team in the submission (google form)
+Follow these steps
+Choose a project idea (AI for Education, AI for RFP, and more later)
+Come up with pain points
+Do market research (existing product, etc.)
+Do user research via a class survey (your group needs to create the google survey)
+Come up with the solution (what AI product you want to build, how do you plan to do it)
+Write a proposal (either word doc or presentation format)
+Presentation will be next Thursday
+Over the next few days, we will have small sessions where some of our instructors/project managers share their project experiences)
+
+
+List of project ideas: 
+AI for Education
+AI for Instructors
+AI for Students
+AI for Schools
+AI for Sales
+AI for RFP
+AI for HR
+AI for Workforce Planning
+AI for Hiring (recruiting)
+AI for Job Applications
+Enterprise AI Hub
+Secure deployment of LLM, Chat, Knowledge Search, and Workflows for enterprises
+Apache Doris / VeloDB
+QA chatbot for Apache Doris
+Text to SQL for Real-time Data Warehouse
+
+Introduction videos
+Project introduction 
+AI for RFP - How to break down problems
+
+How will we do the proposal discussion sessions going forward
+We won't be having online meetings. It's better for everyone to discuss in class. Your instructors will support you.
+Only when we have a virtual guest sessions, we will send a new zoom link.
+Instructors will create breakout rooms
+Your group's breakout room should match your project group number
+You can choose the group here on miro
+Miro
+GenAI Bootcamp - Edtech Idea Board
+Image
+shaohua-weclouddata
+ pinned a message to this channel. See all pinned messages. — 9/2/2025 3:52 PM
+WCD-Carlo — 9/2/2025 4:25 PM
+https://colab.research.google.com/drive/1MQdMiXqSu7HvdmciNROUhJLAlVkRfLCB#scrollTo=nJpWTQshM0VW
+Google Colab
+Image
+openai.OpenAI(api_key=api_key)
+WCD-Carlo — 9/2/2025 4:32 PM
+client.chat.completions.create(
+            model="gpt-3.5-turbo",
+            messages=myhistory
+        )
+
+myhistory <-- check the documentation to see which is the expected format for this
+WCD-Carlo — 9/2/2025 4:45 PM
+[{"role": "user", "content": "What is the capital of France"},
+ {"role": "assistant", "content": "Paris"},
+ {"role": "user", "content": "Of Germany?"},
+ {"role": "assistant", "content": "Berlin"},
+]
+Sara AlSadoun — 9/2/2025 9:15 PM
+Hey everyone! I found an online portal with all the open data in Saudi Arabia, organized by a ministry or organization. Each one has its own dataset—could be helpful for our project
+https://data.gov.sa/ar
+بنك البيانات الوطني
+بنك البيانات الوطني
+نظام متكامل لبنك البيانات الوطني يهدف إلى تعزيز جودة البيانات، وتشجيع تبادلها بين الجهات، ودعم اقتصاد رقمي قائم على البيانات.
+بنك البيانات الوطني
+Esteban - Gen AI - WCD
+ started a thread: Week 1 - Day 4 - Python Fundamentals. See all threads. — 9/3/2025 9:02 AM
+Week 1 - Day 4 - Python Fundamentals
+20 Messages ›
+There are no recent messages in this thread.
+Sara AlSadoun — 9/3/2025 9:50 AM
+Image
+WCD-Carlo — 9/3/2025 9:57 AM
+https://miro.com/app/board/uXjVJON3pp8=/
+Miro
+GenAI Bootcamp - Edtech Idea Board
+Image
+WCD-Carlo — 9/3/2025 11:47 AM
+https://colab.research.google.com/drive/16uVWT0jqPZu2WmdbrBACMO8zFsor6kz2
+Google Colab
+Image
+Attachment file type: unknown
+Pandas_5_Pandas_vs_SQL_Joins_(demo).ipynb
+116.36 KB
+WCD-Carlo — 9/3/2025 12:01 PM
+Attachment file type: unknown
+Pandas_1_Introduction.ipynb
+60.19 KB
+Esteban - Gen AI - WCD
+ started a thread: Nice Things. See all threads. — 9/3/2025 1:15 PM
+Nice Things
+2 Messages ›
+There are no recent messages in this thread.
+NORA — 9/3/2025 1:38 PM
+I have sickleave, who should I send it to?
+shaohua-weclouddata — 9/3/2025 2:50 PM
+Hi class, I've responded to all of you who have submitted the project proposal (pain points summary). For those of you who have not submitted anything yet, not rush. If you want early feedback, feel free to upload your work in progress.
+shaohua-weclouddata — 9/3/2025 3:16 PM
+Hi class, I just realized something. It's better for each team to have a google doc for collaboration. It's easier for the faculty team to provide feedback directly on your proposal as well. I've now updated the google form and instead of requesting file upload, you just need to paste the google doc link. PLEASE make sure you make it public so we can access.
+shaohua-weclouddata — 9/3/2025 6:22 PM
+@WCD-Idris
+WCD-Idris — 9/3/2025 9:07 PM
+Hi Nora
+I hope you get well soon. 
+
+Sorry for the late reply. Please inform Abdul Aziz since Moayad is on leave this week. Usually SDA requires doctor's note to be excused. Kindly check with him. Thanks
+aalhudhayf@sure.com.sa 
+Esteban - Gen AI - WCD
+ started a thread: Week 1 - Day 5 - Python / Class Challenge. See all threads. — 9/4/2025 9:14 AM
+Week 1 - Day 5 - Python / Class Challenge
+6 Messages ›
+There are no recent messages in this thread.
+shaohua-weclouddata — 9/4/2025 11:19 AM
+Dear onsite class, to make it easy for each team to collaborate and for the faculty team to provide real-time, we created a google doc for each group. Please move your proposal to this document for better collaboration. 
+
+Group 1    https://docs.google.com/document/d/1o9p37ecZpK6SCXX7FEwEdIm1Tm2KQtujo7HYZ0Kfm10/edit?usp=drive_link
+
+Group 2    https://docs.google.com/document/d/1VJ8z2yoQn4cgAgGewB0CbJ0tAB-9HPQW8PDt-hC8oLw/edit?usp=drive_link
+
+Group 3    https://docs.google.com/document/d/1DbFCP9SoUF_xgTaFMCY9cD5TPQewjprgbM1bcFppyyc/edit?usp=drive_link
+
+Group 4    https://docs.google.com/document/d/1YsJNyK2aAZ8LUJ1XNywaagyAf2AKIhln0a5aw_I6x28/edit?usp=drive_link
+
+Group 5    https://docs.google.com/document/d/1j3Mr3KII8sloftDyv1_Dp9w5xbAQsfKI8hKYdOM1Czs/edit?usp=drive_link
+
+Group 6    https://docs.google.com/document/d/11agYzmYrQ9zoiSe9gDN2wtuJG4WhFU4nqqUQ9I5DQe8/edit?usp=drive_link
+
+Group 7    https://docs.google.com/document/d/1AbTQZOlwY8nXXCFpDNRerFTyx-5BZWBARnPoEw9TpWw/edit?usp=drive_link
+
+Group 8    https://docs.google.com/document/d/1qerOEqUL1aq5ED1XkpI-_EfT76SxzTnLzvQXG6yv_dg/edit?usp=drive_link
+
+Group 9    https://docs.google.com/document/d/1wqlZv7ewOxPijwtnphJBKYnsJyh8Z1TjKBBazI3khTU/edit?usp=drive_link
+
+Group 10    https://docs.google.com/document/d/1_3zoanjGkO7ccf9cNuHDwxhPbRCxP3Uy9PUIApMeyw4/edit?usp=drive_link
+Google Docs
+LLM_Riyadh_Group_1
+Google Docs
+LLM_Riyadh_Group_2
+Image
+Google Docs
+LLM_Riyadh_Group_3
+Image
+Google Docs
+LLM_Riyadh_Group_4
+Google Docs
+LLM_Riyadh_Group_5
+GEN AI MLOps Bootcamp Project Proposal AI Business Plan Generation Application “Your Business Plan Starts Here” Group 5 latifa alsuliman Renad falqi raneem alkhathami Pain Points: Difficulty Starting: New entrepreneurs and small businesses struggle with knowing where to begin when creating a busi...
+Image
+Prabesh Lamichhane
+ started a thread: Week 2, Day 1, Pandas Exercise. See all threads. — 9/7/2025 9:01 AM
+Week 2, Day 1, Pandas Exercise
+22 Messages ›
+There are no recent messages in this thread.
+shaohua-weclouddata — 9/7/2025 4:12 PM
+Hi class, 
+
+How to do user validation survey: 
+https://sda.weclouddata.com/programs/51/courses/39741df5-7c47-45cd-9e0a-adab72d83cec/weeks/5909/materials/53676?topic_id=18169
+
+Sunday (today): Create the survey
+Monday (tomorrow): Ask your class to help you complete the surveys
+You can submit and track your User Validation Link here in this sheet: https://docs.google.com/spreadsheets/d/1FpSqkSQf3YxMymY_yJnMp28z80-sZ97rl-gu_iE4gWo/edit?gid=0#gid=0
+Google Docs
+SDA GenAI Project - User Validation Submission
+Image
+shaohua-weclouddata
+ pinned a message to this channel. See all pinned messages. — 9/7/2025 4:18 PM
+Esteban - Gen AI - WCD — 9/8/2025 8:57 AM
+WeCloudData is inviting you to a scheduled Zoom meeting.
+
+Topic: Gen AI - Riyadh - On Site
+Time: Sep 7, 2025 09:00 AM Riyadh
+        Every week on Sun, Mon, Tue, Wed, Thu, 110 occurrence(s)
+Please download and import the following iCalendar (.ics) files to your calendar system.
+Weekly: https://us02web.zoom.us/meeting/tZcpde2tpz0sH9KRAZTDz0AbrVyKFZKJBLpp/ics?icsToken=DDe7U0efObtaMXGODAAALAAAAO7-TsKrCI_3rxEYVffkZQdKqkjtG2SeXKEvapWqpLdo_HfZ5oLtkiUKjQrTgLli-dekEuUWQmDbUVB1NjAwMDAwMQ&meetingMasterEventId=5bxIbr7lRzqeKqgAoYX-VQ
+Join Zoom Meeting
+https://us02web.zoom.us/j/83424596656?pwd=LaCbrl5BT2b6pOGhDPDJY6cs6daTzb.1
+
+Meeting ID: 834 2459 6656
+Passcode: 726039
+
+---
+
+One tap mobile
++17193594580,,83424596656#,,,,726039# US
++12532050468,,83424596656#,,,,726039# US
+
+Join instructions
+https://us02web.zoom.us/meetings/83424596656/invitations?signature=7RQNm0qVufjbfzRyPrXX8IHTheAAyae_UmW3I1Wl_bk
+Zoom
+Join our Cloud HD Video Meeting
+Zoom is the leader in modern enterprise cloud communications.
+Join our Cloud HD Video Meeting
+Esteban - Gen AI - WCD
+ pinned a message to this channel. See all pinned messages. — 9/8/2025 8:57 AM
+Esteban - Gen AI - WCD
+ started a thread: Week 2 - Day 2 - Pandas. See all threads. — 9/8/2025 9:21 AM
+Week 2 - Day 2 - Pandas
+39 Messages ›
+There are no recent messages in this thread.
+WCD-Idris — 9/8/2025 11:59 AM
+@ai-2025-q3-onsite 
+Hi students! 👋
+
+Hope Week 2 is going well so far! We’d appreciate it if you could take a few minutes to share your feedback on the instructors based on your experience so far.
+
+📝 Feedback Form: https://forms.gle/YaWtdG172KY66U1h8
+
+Please try to complete it by 9:00 AM Riyadh time tomorrow. Your responses are anonymous and will help us improve the bootcamp experience! 🙌
+
+Thanks a lot!
+Google Docs
+GenAI LLM (Onsite) Instructor Review Form
+Thank you for taking the time to provide feedback to our instructor team. Your input is valuable and helps us improve everyone's learning experience.
+
+This is an anonymous survey.
+Image
+WCD-Idris — 9/8/2025 2:59 PM
+@ai-2025-q3-onsite 
+I hope you are able to access the feedback form link.
+ProBot ✨
+APP
+ — 9/8/2025 4:29 PM
+No points have been recorded yet
+use /help points for more info!
+
+Requested by esturban
+Esteban - Gen AI - WCD — 9/8/2025 4:45 PM
+http://modal.com/
+
+Here you can get free GPUs (smaller ones). check it out
+Modal
+Modal: High-performance AI infrastructure
+Bring your own code, and run CPU, GPU, and data-intensive compute at scale. The serverless platform for AI and data teams.
+Modal: High-performance AI infrastructure
+Esteban - Gen AI - WCD — 9/8/2025 6:56 PM
+@ai-2025-q3-onsite , please remember to complete the survey when you have a chance please. It helps us adjust the material, our teaching style, etc to best help you over the next 10.5 weeks. ⁠ai-2025-q3-onsite⁠
+Prabesh Lamichhane
+ started a thread: Week 2 Day 3. See all threads. — 9/9/2025 11:44 AM
+Week 2 Day 3
+10 Messages ›
+There are no recent messages in this thread.
+WCD-Idris — 9/9/2025 4:36 PM
+@ai-2025-q3-onsite 
+Dear Students
+For those of you who have not completed the instructor review, please complete it before end of class today.
+Thanks
+Esteban - Gen AI - WCD — 9/10/2025 9:12 AM
+https://us02web.zoom.us/j/83424596656?pwd=LaCbrl5BT2b6pOGhDPDJY6cs6daTzb.1
+
+Here is the meeting for the daily Gen AI video for anyone who may need it
+Zoom
+Join our Cloud HD Video Meeting
+Zoom is the leader in modern enterprise cloud communications.
+Join our Cloud HD Video Meeting
+WCD-Carlo — 9/10/2025 2:54 PM
+Around 10 still missing
+Personal Interests form
+
+https://forms.gle/7uEbDwkpmvSt4qY27
+Google Docs
+Personal Interests for challenges
+It will be more fun to work on projects related to your hobbies and passions. You can also work with someone with your same interests.
+Image
+Esteban - Gen AI - WCD — 9/10/2025 3:04 PM
+Here is the ROI of AI google report I had shared in class: https://drive.google.com/file/d/19fLj1LLTWLgMcHINdfe9nlEMGrqBe52S/view?usp=sharing
+
+Remember, think more about the problem than the idea.
+Google Docs
+google_cloud_roi_of_ai_2025.pdf
+Prabesh Lamichhane
+ started a thread: D5, W2. See all threads. — 9/11/2025 9:11 AM
+D5, W2
+5 Messages ›
+There are no recent messages in this thread.
+shaohua-weclouddata — 9/11/2025 9:31 AM
+Hi class, I want to clarify something about the project proposal. At this stage, treat it as an assignment to practice how to develop proposals. It get you and your team to think about the problems and scope out a project plan. It does not have to be your final project. We will re-do the grouping when we start the real client project after week 7. And based on our years of experience helping students get jobs via real projects, one advice I can give is the “company” never mattered. It’s always the project and what you do in the project that help you get the job. 
+WCD-Carlo — 9/11/2025 3:39 PM
+Please complete the survey for hasn't done it yet
+https://forms.gle/7uEbDwkpmvSt4qY27
+Google Docs
+Personal Interests for challenges
+It will be more fun to work on projects related to your hobbies and passions. You can also work with someone with your same interests.
+Image
+WCD-Carlo — 9/11/2025 4:36 PM
+This is the Google Form for the proposal 
+https://docs.google.com/forms/d/e/1FAIpQLSf9fWhCD-vHVDICslv_XGQy7uilw0nAvCM7ULyZ718gu8JIvg/viewform?usp=sharing&ouid=103444302008897602878
+Google Docs
+RCP - Proposal Submission
+Week 1 & 2 will be more about intuition building and product ideation. We'd like everyone to go through the process as a AI product owner. You will need to:
+Research pain points
+Do market research and gather client requirements
+Propose a solution (doesn't have to be perfect initially)
+Image
+Prabesh Lamichhane
+ started a thread: D1, W3. See all threads. — 9/14/2025 11:25 AM
+D1, W3
+1 Message ›
+There are no recent messages in this thread.
+WCD-Carlo — 9/14/2025 1:18 PM
+Attachment file type: unknown
+ML_3_Regression_Explainer_(demo).ipynb
+74.28 KB
+WCD-Carlo — 9/14/2025 1:47 PM
+Attachment file type: unknown
+ML_6_Ensemble_Trees_1_Bagging_Explained_(demo_solution).ipynb
+400.99 KB
+WCD-Carlo — 9/14/2025 4:30 PM
+Attachment file type: unknown
+ML_6_Ensemble_Trees_6_Credit_Risk_(quiz).ipynb
+23.19 KB
+shaohua-weclouddata — 9/14/2025 5:41 PM
+Hi Class, the first presentation hosted on Monday won't be graded. It's meant to teach everyone how to deliver a proposal. All presentations afterwards during the program will be graded. Throughout the project we expect to do 2-3 more presentations. Let's see if we can use these real projects to CREATE employment opportunities for ourselves, or even startup ideas. I'm very eager to know.
+WCD-Carlo — 9/15/2025 10:32 AM
+Attachment file type: unknown
+ML_7_Hyper_Parameter_Tuning_(demo_solution) (1).ipynb
+395.69 KB
+Esteban - Gen AI - WCD — 9/15/2025 10:40 AM
+Here's the anonymous questions, we will go through a bit of it in the afternoon. Any of the topics in class that we would like to revisit: https://forms.gle/haS9BKqg4NWhbvbU6
+
+@ai-2025-q3-onsite
+Google Docs
+Anonymous Questions
+To make sure that we make the most of our time together, we want to create a private survey that does not collect any information except questions you have in the process of learning.
+
+We are excited to be here and teach you, so please provide any feedback or share questions you might have. Even if we have gone through it in the class, our obje...
+Image
+WCD-Idris — 9/15/2025 12:07 PM
+📢 Important Notice 
+
+Dear Students @here,
+
+Please note that next week Tuesday, September 23rd will be an official holiday on the occasion of Saudi National Day 🇸🇦.
+
+We wish you a joyful and restful holiday! 💚
+
+Classes will resume as usual on Wednesday, September 24th. 
+WCD-Idris
+ pinned a message to this channel. See all pinned messages. — 9/15/2025 12:07 PM
+ProBot ✨
+APP
+ — 9/15/2025 1:04 PM
+No points have been recorded yet
+use /help points for more info!
+
+Requested by esturban
+Esteban - Gen AI - WCD
+ started a thread: W3 D2. See all threads. — 9/15/2025 2:24 PM
+W3 D2
+10 Messages ›
+There are no recent messages in this thread.
+Esteban - Gen AI - WCD — 9/16/2025 1:08 PM
+Here is the build a large language model from scratch book:
+https://drive.google.com/file/d/1w3J3aaqZXuqHl81yRLc4vrRbAspZr5N4/view?usp=sharing
+Google Docs
+Sebastian Raschka - Build a Large Language Model (From Scratch)-Man...
+Esteban - Gen AI - WCD
+ started a thread: W3 D3. See all threads. — 9/16/2025 2:15 PM
+W3 D3
+17 Messages ›
+There are no recent messages in this thread.
+Prabesh Lamichhane
+ started a thread: W#, D4. See all threads. — 9/17/2025 11:27 AM
+W#, D4
+6 Messages ›
+There are no recent messages in this thread.
+shaohua-weclouddata — 9/17/2025 12:45 PM
+@here Hi class, now that we have completed the project proposal, I'd like to clarify a few things: 
+
+The proposal presentation we did this week is a practice.
+Your final project can be different from the one you did in week 1-3.
+You don't have to stay in the same project team for your final project
+Usually the capstone project officially starts in week 9 or week 10. Compared to data science, analytics, and data engineering, LLM and LLMOps are big topics and more advanced and require more product thinking, research, and design. That's why the preparation needs to start sooner if you need to build an awesome project.
+Between now and week 9/10, we will continue to spend 1 hour a day to work on the project. Teams can choose whether to spend more time.
+In case the project proposal you submitted in week 3 is not the final project you want to work on, we can give you additional reading/exercise materials every day. And we welcome new project ideas before week 9 as well.
+Regarding the clients, we're in the process of finding more clients. So far, we have 
+WeCloudData if you want to work on Edtech AI
+Beamdata if you want to work on MLOps/LLMOps and work with our best engineers
+VeloDB (wont' start till Week 9)
+We will have more ideas about the clients in week 7.
+
+Thanks
+Esteban - Gen AI - WCD
+ started a thread: W4 - Day 1 - Intro to NLP. See all threads. — 9/21/2025 9:09 AM
+W4 - Day 1 - Intro to NLP
+18 Messages ›
+ABDULAZIZ ALSOHIMY
+Click to see attachment
+26d ago
+shaohua-weclouddata — 9/21/2025 3:51 PM
+@here Hi class, for those of you who work have decided to work on education and RFP related projects, we are reviewing your proposals and will have internal discussions. We will then arrange meetings with our team this week on Wednesday or Thursday to discuss the requirements and data access. If you have your own project ideas, we will arrange project kickoff discussions as well.
+shaohua-weclouddata — 9/21/2025 4:49 PM
+@here hi class, tomorrow or later this week we will have a team challenge on data annotation. You can now get started with a preview or start preparing your huggingface account in case you're curious. We will still walk you through everything step by step tomorrow. So going through this instruction today is not mandatory.  https://colab.research.google.com/drive/11htEy6H57rOTZKxPfSjmCm61DW-y4ivK?usp=sharing
+Google Colab
+Image
+WCD-Idris — 9/22/2025 10:30 AM
+📢 Instructor Feedback Survey
+
+@here Hi class! 🎉
+We’ve successfully completed our first milestone and capstone proposal 👏. Now, before the upcoming holiday, we’d like to gather your feedback once again. This will help us see whether previous feedback has been addressed and identify what else can be improved moving forward.
+
+👉 Please take a few minutes to fill out the survey here:
+🔗 Instructor Feedback Form: https://forms.gle/CiAfRxqz1E1iCSAb6
+
+📝 Instructors will give you time in class to finish the survey. Please try to complete it within that time. If you’re unable to, kindly complete it by end of today.
+
+Thank you for your valuable input! 🙌
+Google Docs
+GenAI LLM (Onsite) Instructor Review Form
+Thank you for taking the time to provide feedback to our instructor team. Your input is valuable and helps us improve everyone's learning experience.
+
+This is an anonymous survey.
+Image
+Prabesh Lamichhane
+ started a thread: W4, Day 2. See all threads. — 9/22/2025 11:08 AM
+W4, Day 2
+2 Messages ›
+Manal Alyami
+Click to see attachment
+26d ago
+WCD-Carlo — 9/22/2025 1:41 PM
+imports
+import nltk
+from nltk.stem.porter import PorterStemmer
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.model_selection import train_test_split
+from sklearn.svm import LinearSVC
+from sklearn.metrics import accuracy_score, f1_score
+from sklearn.preprocessing import LabelEncoder
+import numpy as np
+import pandas as pd
+import re
+!gdown --folder https://drive.google.com/drive/folders/1mySRrGxp5TONtP-yGeoeEh2HL-qkRXKJ?usp=drive_link
+Google Drive
+WCD-Carlo — 9/22/2025 2:28 PM
+Attachment file type: unknown
+Untitled70.ipynb
+79.17 KB
+le = LabelEncoder()
+
+sent = le.fit_transform(sent)
+classlabels = le.classes
+WCD-Carlo — 9/22/2025 2:36 PM
+X_train, X_test, y_train, y_test = train_test_split(text_tokens_feat, sent, random_state = 0)
+
+clf = LinearSVC()
+
+clf.fit(X_train, y_train)
+
+y_pred = clf.predict(X_test)
+
+print("F1 score: ", f1_score(y_test, y_pred, average='macro'))
+WCD-Carlo — 9/22/2025 2:45 PM
+from sentence_transformers import SentenceTransformer
+
+Load a pretrained Sentence Transformer model
+model = SentenceTransformer("all-MiniLM-L6-v2")
+
+The sentences to encode
+sentences = [
+    "The weather is lovely today.",
+    "It's so sunny outside!",
+    "He drove to the stadium.",
+]
+
+Calculate embeddings by calling model.encode()
+embeddings = model.encode(sentences)
+print(embeddings.shape)
+pip install -U sentence-transformers
+Abdullah Alaql — 9/22/2025 3:06 PM
+import torch
+import torch.nn as nn
+import torch.optim as optim
+from torch.autograd import Variable
+
+Convert sparse matrix to dense numpy array
+x_test_dense = x_test.toarray()
+y_pred_dense = y_pred
+
+X = Variable(torch.from_numpy(x_test_dense), requires_grad=False).type(torch.FloatTensor)
+y = Variable(torch.from_numpy(y_pred_dense), requires_grad=False).type(torch.LongTensor)
+
+W1=Variable(torch.rand(x_test_dense.shape[1], 20).type(torch.FloatTensor),requires_grad=True)
+W2=Variable(torch.rand(20, 50).type(torch.FloatTensor),requires_grad=True)
+W3=Variable(torch.rand(50, len(Class_labels)).type(torch.FloatTensor),requires_grad=True)
+
+Define the neural network
+class Net(nn.Module):
+    def init(self):
+        super(Net, self).init()
+        self.fc1 = nn.Linear(x_test_dense.shape[1], 20)
+        self.relu1 = nn.ReLU()
+        self.fc2 = nn.Linear(20, 50)
+        self.relu2 = nn.ReLU()
+        self.fc3 = nn.Linear(50, len(Class_labels))
+
+    def forward(self, x):
+        x = self.fc1(x)
+        x = self.relu1(x)
+        x = self.fc2(x)
+        x = self.relu2(x)
+        x = self.fc3(x)
+        return x
+
+model = Net()
+
+Define loss function and optimizer
+criterion = nn.CrossEntropyLoss()
+optimizer = optim.Adam(model.parameters(), lr=0.001)
+
+Train the model
+num_epochs = 100
+for epoch in range(num_epochs):
+    outputs = model(X)
+    loss = criterion(outputs, y)
+
+    optimizer.zero_grad()
+    loss.backward()
+    optimizer.step()
+
+    if (epoch+1) % 10 == 0:
+        print(f'Epoch [{epoch+1}/{num_epochs}], Loss: {loss.item():.4f}')

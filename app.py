@@ -1,84 +1,40 @@
+# this will import the function and implement a simple interface to ask a question
 
-from openai import OpenAI
+
 import streamlit as st
 
-api_key = ""
-import streamlit as st
-from langchain_openai import ChatOpenAI
-from langchain.schema import HumanMessage, AIMessage, SystemMessage
-
-st.markdown("# ChatGPT-like clone")
-
-if st.button("Click me"):
-    st.markdown("Hello")
+from utils import gen_reply
 
 
-options = st.multiselect("What is you favorite color", ["Green", "Black"])
-
-st.write("You selected: ", options)
-
-agree = st.checkbox("I agree")
-
-if agree:
-    st.write("Great!")
-
-
-st.markdown('''# Title
-
-## Subtitle
-
-- item 1
-- item 2
-
-1. item 1 
-2. item 2
-
-**this is bold**
-
-*this is italic*
-            [google](http://www.google.com)
-
-
-
-            ''')
-
-# Initialize LangChain ChatOpenAI instead of OpenAI client
-llm = ChatOpenAI(
-    api_key=api_key,
-    model_name="gpt-3.5-turbo",
-    streaming=True,
-    temperature=0.7
+@st.cache_resource
+def load_faiss_index():
+    from langchain_community.vectorstores import FAISS
+    from langchain_openai import OpenAIEmbeddings
+    from langchain_openai import ChatOpenAI
+    import os
+    os.environ['OPENAI_API_KEY'] =  st.secrets["OPENAI_API_KEY"]
+    embeddings = OpenAIEmbeddings()
+    db = FAISS.load_local(
+    "discord_index",
+    embeddings=embeddings,
+    allow_dangerous_deserialization=True  # needed for pickle files
 )
+    return db
 
-if "openai_model" not in st.session_state:
-    st.session_state["openai_model"] = "gpt-3.5-turbo"
 
-if "messages" not in st.session_state:
-    st.session_state.messages = []
+# Load once, cached between reruns
+db = load_faiss_index()
 
-# Display chat history
-for message in st.session_state.messages:
-    with st.chat_message(message["role"]):
-        st.markdown(message["content"])
+# Streamlit UI
+st.title("Discord assistant")
 
-# Handle new user input
-if prompt := st.chat_input("What is up?"):
-    st.session_state.messages.append({"role": "user", "content": prompt})
-    with st.chat_message("user"):
-        st.markdown(prompt)
+# Text input
+user_input = st.text_input("Enter your message:")
 
-    with st.chat_message("assistant"):
-        # Convert messages to LangChain format
-        langchain_messages = []
-        for m in st.session_state.messages:
-            if m["role"] == "user":
-                langchain_messages.append(HumanMessage(content=m["content"]))
-            elif m["role"] == "assistant":
-                langchain_messages.append(AIMessage(content=m["content"]))
-            elif m["role"] == "system":
-                langchain_messages.append(SystemMessage(content=m["content"]))
-        
-        # Stream the response
-        response = st.write_stream(llm.stream(langchain_messages))
-    
-    st.session_state.messages.append({"role": "assistant", "content": response})
+# Button
+if st.button("Generate Reply"):
+    if user_input.strip():
+        response = gen_reply(user_input, db)
+        st.write(response)
+    else:
+        st.warning("Please enter some text first!")
