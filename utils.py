@@ -1,22 +1,18 @@
 # I want a function that takes in a question related to our course and returns an answer
 
-
+import streamlit as st
+from langchain_community.vectorstores import FAISS
+from langchain_openai import OpenAIEmbeddings
+from langchain_openai import ChatOpenAI
+import os
 
 def gen_reply(query, db):
-
-    import streamlit as st
-    from langchain_community.vectorstores import FAISS
-    from langchain_openai import OpenAIEmbeddings
-    from langchain_openai import ChatOpenAI
-    import os
 
 
     os.environ['OPENAI_API_KEY'] =  st.secrets["OPENAI_API_KEY"]
 
     docs = db.similarity_search(query)
-
     context = str([i.page_content for i in docs])
-
     model = ChatOpenAI(model="gpt-4o", temperature=0)
     mymex =     [
         ("system", "You are a helpful AI bot."),
